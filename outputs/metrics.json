@@ -1,0 +1,39 @@
+{
+  "model": "logreg",
+  "n_patients": 918,
+  "n_test": 184,
+  "cv_auc": {
+    "logreg": 0.8924,
+    "svm": 0.8903,
+    "random_forest": 0.8887,
+    "grad_boost": 0.8814,
+    "ensemble": 0.8922
+  },
+  "leave_one_site_out_auc": {
+    "cleveland": 0.872,
+    "hungarian": 0.902,
+    "switzerland": 0.741,
+    "va": 0.73
+  },
+  "test_auc": 0.934,
+  "test_accuracy": 0.864,
+  "test_recall": 0.931,
+  "test_precision": 0.841,
+  "brier": 0.104,
+  "threshold": 0.41,
+  "auc_95ci": [
+    0.901,
+    0.965
+  ],
+  "recall_95ci": [
+    0.879,
+    0.979
+  ],
+  "top_features": {
+    "cp": 0.0478,
+    "sex": 0.0143,
+    "oldpeak": 0.0142,
+    "ca": 0.0128,
+    "thal": 0.011
+  }
+}
